@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hello there, I'm Antoni 
 
-<!--
-**AntoniWnek/AntoniWnek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Cybersecurity engineering student in Krakow, focusing on defensive security (Blue Team), network architecture, and cloud infrastructure. I actively bridge the gap between academic theory and enterprise reality by building advanced homelab environments.
 
-Here are some ideas to get you started:
+#### Current Focus
+- Architecting Enterprise-grade Security Labs on **GCP** using **Terraform**.
+- Developing Threat Hunting and log analysis skills using **BigQuery**.
+- Preparing for the HTB Certified Junior Cybersecurity Analyst (CJCA) certification.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tech Stack & Tools
+* **Cloud & IaC:** Google Cloud Platform (VPC, IAM), Terraform
+* **Systems & Networks:** Linux (Debian/Ubuntu), Wireshark, Bash
+* **Security Operations:** DFIR, Vulnerability Assessment, OSINT
+
+#### Connect with me
+* [LinkedIn] https://www.linkedin.com/in/antoni-wnęk/
